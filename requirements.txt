@@ -401,9 +401,11 @@ nvidia-cusolver==12.0.3.29 ; sys_platform == 'linux' \
     --hash=sha256:3bb6e65ce0beaeafdd069b320246e8f17c1cd30ddb27a0539143a3706733a4d8 \
     --hash=sha256:6f54c2eed5edab54c224dd1852dde80ba76b2b78e6d3ce7344fef5dfc66d16ab
     # via torch
-nvidia-cusparse==12.6.2.49 ; sys_platform == 'linux' \
-    --hash=sha256:5d3269c19283a0057fb5ebfb003ae2a10c97a28a6958f4238354826b055827c7 \
-    --hash=sha256:efcf0b01e3a0827c144feff5391456b8a06e9ce63dcd51c0943e32e605251952
+nvidia-cusparse==12.9.8.2 ; sys_platform == 'linux' \
+    --hash=sha256:603efdc3f837442c2ed80b58f0a9fa0756dab5669287c69c91da74239e5850f0 \
+    --hash=sha256:8317dda0eb5c069c6b1617a7e26ef65f6fff84e92a8303a022827f3dc383dd82 \
+    --hash=sha256:aadc278564bdf0b1fec3fac1edc348eb536135f4644190e4bb29a91f8010ab0a \
+    --hash=sha256:ae8e3be8fcd27d52d96e120c1d5ab03ea905d68400dcdd0417839b597887d7dc
     # via
     #   nvidia-cusolver
     #   torch
