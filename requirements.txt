@@ -735,24 +735,17 @@ torch==2.13.0 ; sys_platform != 'darwin'
     #   torchaudio
     #   torchvision
     #   triton-examples
-torchaudio==2.9.1 ; python_full_version < '3.15' and platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and sys_platform == 'linux' \
-    --hash=sha256:5dafd218713e88a91c02dcd943a71e0e48801740348fc55cb29bbb16d75d84d8 \
-    --hash=sha256:5ef7cafc15785a0a737b325a10d0817d9490d8d58402abd20e404993c20ef32e \
-    --hash=sha256:b3c75f87e325946276c952864dbce2c8fabc88a00d86730c3d5bc0999ebf7789 \
-    --hash=sha256:df94e4e0f67216891e24ef552006afb4f863c901361a0ee901c2c41c3d315545 \
-    --hash=sha256:fdfc6d85ada252c74841af65dc52caea9b12ef6c2487da3dba9068e116afb0e0
+torchaudio==2.11.1 ; python_full_version < '3.15' and platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and sys_platform == 'linux' \
+    --hash=sha256:0173b5b51e1368aa88de3cbe4e98508b5e9df4d8d59356c4e1fbc830c96191ef \
+    --hash=sha256:46ea71634d181f797370f046075ea982043c228b38d674fd7d9fc1c855a37b6a \
+    --hash=sha256:917667ab3e357d286b0e2405a33dc538e4344d554b72e1b2b03382a4352ca857 \
+    --hash=sha256:ad1175202b5cdb7585a38c1330845430e128c4ed8ceb770639318aa40fc1994b
     # via triton-examples
-torchaudio==2.9.1+cu130 ; python_full_version >= '3.15' or platform_machine != 'aarch64' or platform_python_implementation != 'CPython' or sys_platform != 'linux' \
-    --hash=sha256:2e90a149a17a41676f5a2e4e95c3a46baf3a9389af205894c23b056c8ad06daf \
-    --hash=sha256:402819af20f3a84b82e94e0b810fd394d0ad56147d46cd642ffb968ce85b9f5e \
-    --hash=sha256:476b1d25444af333172f892007d18fef473e8f57f030363361ac095b43e80daf \
-    --hash=sha256:59b414fa77f8908c2e8e13866169a0374b554085f1a56b99ff511a28c322be1a \
-    --hash=sha256:7533a17bed21e5b86b8c49fd79656779779f2c991aef2804af6f318d2022ea6a \
-    --hash=sha256:a6c58d5e846da5a90d50bd425e2c24368747cd04297d95c6dd51d3f7f85fea26 \
-    --hash=sha256:a73b4556bec98b1883485c9f7d00bd6b2397dac4ad4a2c839453006058020f1e \
-    --hash=sha256:ac6a7a71e0284aaf78d391d6a45c1fafe65aef6d2300e3af20145ba4a0c9191c \
-    --hash=sha256:e2ab09a0f7c9cd2a5eaa87d84e04bd24852655d741e8cacd6c8bd80e1dc453b9 \
-    --hash=sha256:e6bab62f79b51b9c02516b60bc884155239bef1515d08e29df741a7896422ff8
+torchaudio==2.11.1 ; python_full_version >= '3.15' or platform_machine != 'aarch64' or platform_python_implementation != 'CPython' or sys_platform != 'linux' \
+    --hash=sha256:0173b5b51e1368aa88de3cbe4e98508b5e9df4d8d59356c4e1fbc830c96191ef \
+    --hash=sha256:46ea71634d181f797370f046075ea982043c228b38d674fd7d9fc1c855a37b6a \
+    --hash=sha256:917667ab3e357d286b0e2405a33dc538e4344d554b72e1b2b03382a4352ca857 \
+    --hash=sha256:ad1175202b5cdb7585a38c1330845430e128c4ed8ceb770639318aa40fc1994b
     # via triton-examples
 torchvision==0.24.1 ; python_full_version < '3.15' and platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and sys_platform == 'linux' \
     --hash=sha256:083b9361e677a51e3e5632c80d7a1fdee200ecabf787a14cad9f9ebe1bb523d5 \
