@@ -381,9 +381,11 @@ nvidia-cuda-runtime==13.0.48 ; sys_platform == 'linux' \
     --hash=sha256:5b54d12087a1abff81a4cbfa6556876e3afea1fc60da2e0816da374619810c89 \
     --hash=sha256:b807c0bb925a307bfa667a24f24d253aef8eda3ac4be66b333f2c9d357557008
     # via torch
-nvidia-cudnn-cu13==9.13.0.50 ; sys_platform == 'linux' \
-    --hash=sha256:2150b4850725d30653ec3e365f0732e3e2e3eb8633cf3bd2d3117628dea8b4f9 \
-    --hash=sha256:33f0aa0b64230101b348648fd0693342188071d3f8a137c0cf50051c24b3584b
+nvidia-cudnn-cu13==9.29.0.40 ; sys_platform == 'linux' \
+    --hash=sha256:281e8733cf5fa4b43c062d39b4286a053567ac21f786de87a7c1794bd5e92c82 \
+    --hash=sha256:3adbba481f59362871f90aa538bb8e38821a2017e4e6853ecfd52e9057d25379 \
+    --hash=sha256:62d58751d449331dd064c94935a8c89b39c8812b27c10b793e1c457f7a87b0c5 \
+    --hash=sha256:cd738126611a966646694d5915e5fc68f0299bc603c1c676b58b28e29e7d656a
     # via torch
 nvidia-cufft==12.0.0.15 ; sys_platform == 'linux' \
     --hash=sha256:1885731254835797572ff075f3daf43a2a0a2801210dea26971940dae7e1a367 \
